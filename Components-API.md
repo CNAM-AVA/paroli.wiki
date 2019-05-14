@@ -39,3 +39,14 @@ Usage:
   <Dashboard/>
 </Layout>
 ```
+
+### Advertisement
+
+#### Props
+ Usage:
+ 
+ ```html
+<Layout>
+    <Advertisement/>
+</Layout>
+```
