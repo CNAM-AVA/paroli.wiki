@@ -50,3 +50,18 @@ Usage:
     <Advertisement/>
 </Layout>
 ```
+
+### InfoCard
+
+#### Props
+
+* title - Card title
+* child components - Card's content
+
+Usage:
+
+```html
+<InfoCard title="Accueil">
+    <p>Card content</p>
+</InfoCard>
+```
