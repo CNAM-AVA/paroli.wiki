@@ -1,7 +1,7 @@
 # Subs API
 This is the api to feed the firestore database.
 
-## firestoreCreateSub(parameters)
+* ## firestoreCreateSub(parameters)
 Create a sub in firestore based on the parameters object. Return a promise.
 
 ### Parameters
@@ -26,9 +26,5 @@ Return an object containing the following object:
 {created: false, error: error}
 `
 where error contains the error message.
-
-
-***
-
 
 * ### firestoreAddModToSub(userID, subID)
